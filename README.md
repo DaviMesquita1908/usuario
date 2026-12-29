@@ -6,6 +6,19 @@ Esta API é responsável pelo gerenciamento de usuários dentro do sistema de ag
 
 A aplicação utiliza Spring Data JPA para comunicação com o banco de dados e Spring Security com autenticação baseada em JWT para implementar mecanismos de segurança.
 
+```mermaid
+flowchart TD
+    A[Cliente / Frontend] --> B[BFF]
+
+    B --> C[API de Usuários]
+    B --> D[API de Agendamento de Tarefas]
+    B --> E[API de Notificações]
+
+    C --> F[(PostgreSQL)]
+    D --> G[(MongoDB)]
+    E --> H[Envio de E-mails]
+```
+
 ## Tecnologias Utilizadas
 
 - Java
